@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "category": "food",
+        "amount": 125.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 2,
+        "category": "cab",
+        "amount": 325.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 3,
+        "category": "bus",
+        "amount": 60.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 4,
+        "category": "shopping",
+        "amount": 1200.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 5,
+        "category": "movie",
+        "amount": 300.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 6,
+        "category": "food",
+        "amount": 255.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 7,
+        "category": "cab",
+        "amount": 156.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 8,
+        "category": "exam fees",
+        "amount": 1600.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 9,
+        "category": "bus",
+        "amount": 100.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 10,
+        "category": "shopping",
+        "amount": 850.0,
+        "date": "2026-05-11"
+    },
+    {
+        "id": 11,
+        "category": "movie",
+        "amount": 255.0,
+        "date": "2026-05-11"
+    }
+]
